@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0c0e">
+  <meta name="description" content="Yoga Karthikeyan N — Computer Science and Engineering graduate from Madras Institute of Technology, Anna University.">
+  <title>Yoga Karthikeyan N — Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <div class="site-shell">
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Yoga Karthikeyan home">YK<span>.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#credentials">Credentials</a>
+        <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE & ENGINEERING</p>
+          <h1>Building thoughtful<br><span class="muted">solutions with</span><br><span class="accent">technology.</span></h1>
+          <p class="hero-intro">I'm <strong>Yoga Karthikeyan N</strong>, a Computer Science and Engineering graduate from Madras Institute of Technology, Anna University. I enjoy building software and exploring the intersection of backend systems, machine learning and AI security.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
+            <a class="text-link" href="assets/resume.pdf" target="_blank" rel="noopener">View résumé <span>↗</span></a>
+          </div>
+        </div>
+        <div class="hero-aside reveal">
+          <div class="portrait-frame">
+            <div class="portrait-glow"></div>
+            <img class="profile-photo" src="assets/profile.webp" alt="Portrait of Yoga Karthikeyan N">
+            <span class="portrait-caption">YOGA KARTHIKEYAN N · DEVELOPER</span>
+          </div>
+          <div class="hero-meta">
+            <span>BASED IN</span><strong>Chennai, Tamil Nadu</strong>
+            <span>FOCUS AREAS</span><strong>Software · Backend · AI/ML</strong>
+          </div>
+        </div>
+        <div class="hero-foot"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 06</span></div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="section-heading reveal">
+          <p class="eyebrow">01 — A LITTLE ABOUT ME</p>
+          <h2>Curious by nature.<br><span class="muted">Driven to create.</span></h2>
+        </div>
+        <div class="about-content reveal">
+          <p class="large-copy">I’m a Computer Science and Engineering graduate with a foundation in programming, data structures and algorithms. I’m interested in turning ideas into useful, reliable technology.</p>
+          <p>My interests include software development, backend engineering, machine learning and AI security. Through academic and personal projects, I’ve worked with modern development tools and explored practical applications of natural language processing and large language models.</p>
+          <div class="about-tags"><span>Problem solving</span><span>Continuous learning</span><span>Building useful things</span></div>
+        </div>
+      </section>
+
+      <section class="section education-section" id="education">
+        <div class="section-heading reveal">
+          <p class="eyebrow">02 — THE FOUNDATION</p>
+          <h2>Education<span class="accent">.</span></h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-date">2022 — 2026</div>
+            <div class="timeline-body">
+              <h3>Madras Institute of Technology</h3>
+              <p class="timeline-place">Anna University · Chennai</p>
+              <p>B.E. in Computer Science and Engineering</p>
+              <span class="result-chip">CGPA 6.88</span>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-date">2020 — 2022</div>
+            <div class="timeline-body">
+              <h3>Sri Seshaas International Public School</h3>
+              <p class="timeline-place">Salem · CBSE</p>
+              <p>Higher Secondary (XII)</p>
+              <span class="result-chip">72%</span>
+            </div>
+          </article>
+          <article class="timeline-item reveal">
+            <div class="timeline-date">Secondary</div>
+            <div class="timeline-body">
+              <h3>Sri Seshaas International Public School</h3>
+              <p class="timeline-place">Salem · CBSE</p>
+              <p>Secondary School (X)</p>
+              <span class="result-chip">76.6%</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section projects-section" id="projects">
+        <div class="section-heading reveal">
+          <p class="eyebrow">03 — SELECTED WORK</p>
+          <h2>Projects<span class="accent">.</span></h2>
+          <p class="section-subtitle">A selection of projects exploring language models, document intelligence and web applications.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-featured reveal">
+            <div class="project-top"><span class="project-number">01 / AI SECURITY</span><span class="project-arrow">↗</span></div>
+            <h3>Architectural Defense Layer for Detecting Prompt Injection Attacks in LLMs</h3>
+            <p>Developed a real-time middleware defense system to detect prompt injection and jailbreak attacks in LLMs. The approach combines a fine-tuned all-MiniLM-L6-v2 classifier with Qwen 2.5 Chain-of-Thought reasoning, prompt normalization, semantic drift analysis and weighted decision fusion.</p>
+            <div class="metric-row"><div><strong>91.84%</strong><span>Reported accuracy</span></div><div><strong>~80%</strong><span>Reduction in attack success rate</span></div></div>
+            <div class="tech-list"><span>Python</span><span>Qwen LLM</span><span>Hugging Face</span><span>Streamlit</span><span>all-MiniLM-L6-v2</span></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-top"><span class="project-number">02 / NLP & DOCUMENT AI</span><span class="project-arrow">↗</span></div>
+            <h3>Legal Document Risk Assessor</h3>
+            <p>Developed an NLP tool using BERT to extract clauses from contracts and classify risk levels, supported by preprocessing and machine-learning text classification.</p>
+            <div class="metric-row"><div><strong>87%</strong><span>Risk assessment accuracy</span></div><div><strong>90%+</strong><span>Document Q&A precision</span></div></div>
+            <div class="tech-list"><span>Python</span><span>BERT</span><span>Scikit-learn</span></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-top"><span class="project-number">03 / FULL-STACK WEB</span><span class="project-arrow">↗</span></div>
+            <h3>DealsHub — Smart Deal Aggregator</h3>
+            <p>Developed a deal aggregation platform that identifies and notifies users about personalized shopping deals from major e-commerce platforms such as Amazon and Flipkart.</p>
+            <div class="tech-list"><span>ReactJS</span><span>Spring Boot</span><span>MySQL</span><span>RapidAPI</span><span>JavaScript</span><span>HTML/CSS</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section skills-section" id="skills">
+        <div class="section-heading reveal">
+          <p class="eyebrow">04 — MY TOOLKIT</p>
+          <h2>Skills &amp; technologies<span class="accent">.</span></h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-group reveal"><span class="skill-index">01</span><h3>Programming</h3><div class="skill-items"><span>C</span><span>Java</span><span>Python</span></div></div>
+          <div class="skill-group reveal"><span class="skill-index">02</span><h3>Web &amp; Backend</h3><div class="skill-items"><span>Spring Boot</span><span>React</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div>
+          <div class="skill-group reveal"><span class="skill-index">03</span><h3>Databases</h3><div class="skill-items"><span>PostgreSQL</span><span>MySQL</span></div></div>
+          <div class="skill-group reveal"><span class="skill-index">04</span><h3>Core Computer Science</h3><div class="skill-items"><span>Data Structures &amp; Algorithms</span><span>Operating Systems</span><span>DBMS</span><span>Computer Networks</span><span>Machine Learning</span></div></div>
+          <div class="skill-group reveal"><span class="skill-index">05</span><h3>Tools &amp; Platforms</h3><div class="skill-items"><span>Docker</span><span>Kubernetes (GKE)</span><span>Git</span><span>AWS S3</span><span>JIRA</span></div></div>
+          <div class="skill-group reveal"><span class="skill-index">06</span><h3>Additional</h3><div class="skill-items"><span>OOP</span><span>Cloud (AWS)</span><span>Agile Collaboration</span></div></div>
+        </div>
+      </section>
+
+      <section class="section credentials-section" id="credentials">
+        <div class="section-heading reveal">
+          <p class="eyebrow">05 — MILESTONES</p>
+          <h2>Credentials &amp; recognition<span class="accent">.</span></h2>
+        </div>
+        <div class="credential-list">
+          <article class="credential-row reveal"><span class="credential-type">CERTIFICATION / 01</span><div><h3>Claude Certified Architect — Foundations (CCA-F)</h3><p>Anthropic · Passed · Verification noted on Credly in résumé</p></div><span class="credential-symbol">↗</span></article>
+          <article class="credential-row reveal"><span class="credential-type">CERTIFICATION / 02</span><div><h3>Google Cloud Associate Cloud Engineer</h3><p>Google Cloud</p></div><span class="credential-symbol">↗</span></article>
+          <article class="credential-row reveal"><span class="credential-type">RECOGNITION / 03</span><div><h3>Code Alchemy — Prayatna 25</h3><p>Organized an intercollege coding event during the national-level symposium.</p></div><span class="credential-symbol">✳</span></article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <p class="eyebrow reveal">06 — HAVE A PROJECT IN MIND?</p>
+        <div class="contact-main reveal">
+          <h2>Let's build<br><span class="muted">something meaningful.</span></h2>
+          <a class="contact-email" href="mailto:yogakarthikeyanfx@gmail.com">yogakarthikeyanfx@gmail.com <span>↗</span></a>
+        </div>
+        <div class="contact-bottom">
+          <div><span class="footer-label">LOCATION</span><p>Chennai, Tamil Nadu, India</p></div>
+          <div><span class="footer-label">GITHUB</span><p><a href="https://github.com/yogakarthikeyanfx" target="_blank" rel="noopener">github.com/yogakarthikeyanfx ↗</a></p></div>
+          <div><span class="footer-label">RÉSUMÉ</span><p><a href="assets/resume.pdf" target="_blank" rel="noopener">Open PDF ↗</a></p></div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><a class="wordmark" href="#home">YK<span>.</span></a><span>Designed &amp; built by Yoga Karthikeyan N</span><span>© <span id="year"></span></span></footer>
+  </div>
+</body>
+</html>
